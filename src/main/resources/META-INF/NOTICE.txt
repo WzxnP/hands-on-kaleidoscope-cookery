@@ -1,0 +1,10 @@
+Hands-On Kaleidoscope Cookery includes adaptations of tool orientation, board and pot input, knife timing and ingredient drift from Hands-On Delight 1.8.0 (ToolStroke, BoardBehavior, PotBehavior).
+Copyright (c) 2026 Pocky. See LICENSE_handson_delight in this directory for the full MIT license.
+The recipe book leather and paper textures, oil film, the two pairs of pouring sounds, the simmering loop and the kettle whistle are from that release. The front cover uses the supplied star emblem.
+Skillet handle movement, staggered food flight, face turning, oil spread, splashes and landing adapt SkilletBehavior and PanOil. The knife contact particles and follow speed adapt BoardBehavior and ToolStroke.
+The stockpot and kettle adapt KitchenMotions.Pour. Broth arrivals and serving follow PotBehavior and the floating tea follows KettleBehavior.steeping. Moving surfaces use Diegesis LiquidSim with Cookery's native recipes and textures.
+Stove and tabletop serving adapt KettleBehavior and KettleCups. Layered assembly adapts BoardBehavior and uses the player's native crafting recipes.
+Camera positions, targets, fields of view and book anchors for corresponding workstations are taken from the cutting_board, skillet, cooking_pot, kettle and youkai_steamer scene definitions in that release.
+The compact bottom inventory drawer uses the settings of those scenes. Carry sway, spring motion, drawer slot layout, gain flights and sounds run on the installed Diegesis implementation.
+
+The cutting marks, wok handle gesture and ingredient motion, lid motion, kettle pouring and step indicators adapt BoardBehavior.drawMarks, WokBehavior, LidRest, PotBehavior, KettleBehavior, KitchenMotions.Pour and StepBadge from Hands-On Let's Do 1.3.2. Copyright (c) 2026 Pocky. See LICENSE_handson_letsdo in this directory.

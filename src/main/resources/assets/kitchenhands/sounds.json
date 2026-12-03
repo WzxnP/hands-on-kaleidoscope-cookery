@@ -1,0 +1,14 @@
+{
+  "kettle.pour": {
+    "sounds": ["kitchenhands:kettle/pour1", "kitchenhands:kettle/pour2"]
+  },
+  "kettle.pour_quick": {
+    "sounds": ["kitchenhands:kettle/pour_quick1", "kitchenhands:kettle/pour_quick2"]
+  },
+  "kettle.whistle": {
+    "sounds": ["kitchenhands:kettle/whistle"]
+  },
+  "kettle.simmer": {
+    "sounds": ["kitchenhands:kettle/simmer"]
+  }
+}

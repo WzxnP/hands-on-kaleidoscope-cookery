@@ -1,0 +1,17 @@
+Hands-On Kaleidoscope Cookery · 厨具交互实机演示
+
+画面录制与剪辑：Hands-On Kaleidoscope Cookery 项目贡献者。
+互动设计、声音与配方书纹理适配：Pocky，Hands-On Delight 和 Hands-On Let's Do（MIT）。
+https://github.com/Pocky-l/handson-delight
+https://github.com/Pocky-l/handson-letsdo
+
+厨具、食物和相关美术：Kaleidoscope Official Production Team，森罗物语：厨房。
+https://github.com/KaleidoscopeMods/KaleidoscopeCookery
+https://github.com/KaleidoscopeMods/KaleidoscopeCookery/blob/main/LICENSE-ASSETS
+
+项目方对实机动图的录制、剪辑采用 CC BY-NC-SA 4.0。转载时请保留署名与许可链接。
+可非商业分享，改编请标明改动并使用相同许可。
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Minecraft 游戏画面和商标归相应权利人。社区制作的独立模组。
+https://www.minecraft.net/en-us/usage-guidelines

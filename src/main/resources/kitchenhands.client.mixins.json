@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_21",
+  "package": "local.kitchenhands.mixin",
+  "mixins": ["EmptyKettleMixin"],
+  "client": ["BookNodeAccess", "CookingItemFallbackMixin", "CookingPredictionMixin", "CookingSmokeMixin", "WokStateAccess", "PanFoodRendererMixin", "PanInputsMixin", "SpitFoodRendererMixin", "DrawerAccess", "DrawerSounds", "StationCarryMixin", "StationPointerMixin", "StockpotLidRendererMixin", "BrothSurfaceMixin", "StockpotBubbleMixin", "StockpotFishMixin", "StockpotAwardMixin", "StockpotReceiptMixin", "TeaLidMixin", "TeaServingMixin", "KettleSteamMixin", "TableCupPickMixin", "TableCupRenderMixin", "TableCupUpdateMixin", "TableCupSteamMixin", "TableCupPourParticlesMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
