@@ -8,7 +8,7 @@
 
 1. 启动 Minecraft Java 版 **1.21.1** 的 NeoForge 实例。模组声明的 NeoForge 版本范围为 **21.1.253 至 21.1.x**，本项目在 **21.1.268** 上实测。
 2. 下载 NeoForge 1.21.1 版的 [Diegesis 1.0.0-beta.21](https://www.curseforge.com/minecraft/mc-mods/diegesis/files/all) 和 [Kaleidoscope Cookery 1.7.0](https://modrinth.com/mod/kaleidoscope-cookery/version/1.7.0-neoforge%2Bmc1.21.1)。
-3. 在发布页下载 `kitchenhands-neoforge-1.21.1-1.0.10.jar`，与两个依赖一起放进同一个实例的 `mods` 目录，移走旧版 KitchenHands，再启动游戏。[下载本模组 1.0.10](https://github.com/wangpeng19990310/hands-on-kaleidoscope-cookery/releases/tag/v1.0.10)
+3. 在发布页下载 `kitchenhands-neoforge-1.21.1-1.0.10.jar`，与两个依赖一起放进同一个实例的 `mods` 目录，移走旧版 KitchenHands，再启动游戏。[下载本模组 1.0.10](https://github.com/WzxnP/hands-on-kaleidoscope-cookery/releases/tag/v1.0.10)
 
 多人游戏中，在服务端也安装本项目可启用炉上分茶和逐杯斟茶的服务端同步。
 
